@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sweet Hearth Bakery — Flipbook Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="page-flip.browser.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <div id="book" class="book">
+      <section class="page cover front" data-density="soft">
+        <div class="page-content cover-content">
+          <div class="cover-hero">
+            <img
+              src="assets/images/cover-hero.jpg"
+              alt="Sunlight flooding the front counter of Sweet Hearth Bakery"
+            />
+            <div class="cover-overlay">
+              <span class="cover-badge">Sweet Hearth Bakery</span>
+              <h1>Where mornings bloom in butter and light.</h1>
+              <p class="cover-lead">
+                Small-batch breads, slow-fermented pastries, and coffee poured with ceremony for our Market Lane
+                neighbors.
+              </p>
+              <div class="cover-meta">
+                <span>Market Lane · Riverford</span>
+                <span>Since 2012</span>
+              </div>
+            </div>
+          </div>
+          <div class="cover-footer">
+            <span class="cover-folio">Flip to begin</span>
+            <span class="page-number">Cover</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content toc-content">
+          <p class="eyebrow">Inside</p>
+          <h2>The Sweet Hearth experience</h2>
+          <p class="lede">
+            Turn each page for a tour of our seasonal bakes, coffee rituals, and the flour-dusted crew who keep the
+            ovens humming.
+          </p>
+          <ul class="toc">
+            <li>
+              <button class="toc-link" data-target="2">
+                <span class="toc-index">02</span>
+                <div class="toc-body">
+                  <span class="toc-title">Our Story</span>
+                  <span class="toc-desc">Dawn routine · grain partners · welcome ritual</span>
+                </div>
+                <span class="toc-arrow">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="toc-link" data-target="3">
+                <span class="toc-index">03</span>
+                <div class="toc-body">
+                  <span class="toc-title">Signature Cakes</span>
+                  <span class="toc-desc">Celebrations layered in buttercream clouds</span>
+                </div>
+                <span class="toc-arrow">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="toc-link" data-target="4">
+                <span class="toc-index">04</span>
+                <div class="toc-body">
+                  <span class="toc-title">Morning Pastries</span>
+                  <span class="toc-desc">Croissant table · hearth loaves · seasonal sweets</span>
+                </div>
+                <span class="toc-arrow">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="toc-link" data-target="5">
+                <span class="toc-index">05</span>
+                <div class="toc-body">
+                  <span class="toc-title">Coffee &amp; Sips</span>
+                  <span class="toc-desc">House roasts · botanical spritzes · cold brew</span>
+                </div>
+                <span class="toc-arrow">→</span>
+              </button>
+            </li>
+            <li>
+              <button class="toc-link" data-target="6">
+                <span class="toc-index">06</span>
+                <div class="toc-body">
+                  <span class="toc-title">Craft &amp; Community</span>
+                  <span class="toc-desc">The team, testimonials, hours, and contact</span>
+                </div>
+                <span class="toc-arrow">→</span>
+              </button>
+            </li>
+          </ul>
+          <div class="page-footnote">Seasonal menu refreshed weekly · ask about catering &amp; events</div>
+          <div class="page-number page-number--right">1</div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content story-content">
+          <div class="story-grid">
+            <div class="story-copy">
+              <p class="eyebrow">Our story</p>
+              <h2>Dawn-lit ovens, flour-dusted hands.</h2>
+              <p>
+                We mill grain before sunrise, laminate under linen, and open doors with the aroma of cultured butter
+                spilling into Market Lane. Every loaf, tart, and latte honors the farmers, roasters, and neighbors who
+                make Sweet Hearth feel like home.
+              </p>
+              <ul class="story-highlights">
+                <li>
+                  <strong>Local grain</strong>
+                  <span>Stone-milled within eight miles for a tender crumb and rich aroma.</span>
+                </li>
+                <li>
+                  <strong>Fermentation</strong>
+                  <span>Two- to three-day cold proofs that coax depth from every layer.</span>
+                </li>
+                <li>
+                  <strong>Hospitality</strong>
+                  <span>Table service meets counter warmth—stay for the second cup.</span>
+                </li>
+                <li>
+                  <strong>Seasonality</strong>
+                  <span>Produce-led rotation featuring orchard fruit, backyard herbs, and market finds.</span>
+                </li>
+              </ul>
+            </div>
+            <figure class="story-image">
+              <img src="assets/images/interior.jpg" alt="Guests sharing pastries inside Sweet Hearth Bakery" />
+              <figcaption>Golden hour stretches long across our communal tables.</figcaption>
+            </figure>
+          </div>
+          <div class="page-number page-number--left">2</div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content feature-content">
+          <p class="eyebrow">Signature cakes</p>
+          <h2>Celebrations layered with buttercream clouds.</h2>
+          <p class="lede">
+            Baked-to-order centerpieces for gatherings big and small—crafted with heritage flour, cultured cream, and
+            fruits at peak ripeness.
+          </p>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <img src="assets/images/cake-vanilla.jpg" alt="Vanilla bean cake crowned with fresh berries" />
+              <div class="feature-copy">
+                <h3>Vanilla Bean Reverie</h3>
+                <p>Golden sponge, Tahitian vanilla mascarpone, macerated berry ribbon, toasted almond snow.</p>
+                <span class="price">$38 whole · $6 slice</span>
+              </div>
+            </article>
+            <article class="feature-card">
+              <img src="assets/images/cake-ganache.jpg" alt="Slice of chocolate ganache cake on a plate" />
+              <div class="feature-copy">
+                <h3>Midnight Ganache</h3>
+                <p>72% dark chocolate layers, espresso caramel drip, cocoa nib crunch, sea salt finish.</p>
+                <span class="price">$42 whole · $6.50 slice</span>
+              </div>
+            </article>
+            <article class="feature-card">
+              <img src="assets/images/tart.jpg" alt="Citrus tart with berries and toasted meringue" />
+              <div class="feature-copy">
+                <h3>Citrus Solstice Tart</h3>
+                <p>Meyer lemon custard, brûléed grapefruit, torched Swiss meringue peaks, candied zest.</p>
+                <span class="price">$34 whole · $5 slice</span>
+              </div>
+            </article>
+          </div>
+          <div class="page-number page-number--right">3</div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content pastry-content">
+          <div class="pastry-header">
+            <p class="eyebrow">Morning ritual</p>
+            <h2>Laminate, fold, proof, repeat.</h2>
+            <p class="lede">
+              The pastry table changes with the market—arrive early for still-warm layers or reserve a loaf for the
+              afternoon swirl of friends.
+            </p>
+          </div>
+          <div class="pastry-grid">
+            <article class="menu-card">
+              <img src="assets/images/croissant.jpg" alt="Sea salt croissant stacked on a tray" />
+              <div class="menu-card__body">
+                <h3>Sea Salt Croissant</h3>
+                <p>Hand-laminated with Normandy butter, shaved sea salt, crisp, flaky, unforgettable.</p>
+                <span class="price">$4.50</span>
+              </div>
+            </article>
+            <article class="menu-card">
+              <img src="assets/images/sourdough.jpg" alt="Crusty country sourdough loaf" />
+              <div class="menu-card__body">
+                <h3>Hearth Sourdough</h3>
+                <p>48-hour ferment, stone-milled wheat, blistered crust, tender-open crumb.</p>
+                <span class="price">$8</span>
+              </div>
+            </article>
+            <article class="menu-card">
+              <img src="assets/images/tart.jpg" alt="Seasonal stone-fruit galette with glaze" />
+              <div class="menu-card__body">
+                <h3>Seasonal Galette</h3>
+                <p>Buttery rye crust folded around orchard fruit, herb sugar, honey glaze.</p>
+                <span class="price">$6.50</span>
+              </div>
+            </article>
+            <article class="menu-card">
+              <img src="assets/images/dough-process.jpg" alt="Baker laminating dough with butter" />
+              <div class="menu-card__body">
+                <h3>Cardamom Morning Bun</h3>
+                <p>Laminated dough twirled with cardamom sugar, orange zest syrup, vanilla bean glaze.</p>
+                <span class="price">$5</span>
+              </div>
+            </article>
+          </div>
+          <div class="page-number page-number--left">4</div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content coffee-content">
+          <div class="coffee-hero">
+            <img src="assets/images/coffee.jpg" alt="Barista pouring latte art into a ceramic mug" />
+            <div class="coffee-overlay">
+              <p class="eyebrow">Coffee &amp; sips</p>
+              <h2>Roasted weekly, poured with intention.</h2>
+              <ul class="coffee-list">
+                <li><span>Maple Cardamom Latte</span><span>$5.50</span></li>
+                <li><span>Heirloom Cascara Cold Brew</span><span>$5.25</span></li>
+                <li><span>Rosemary Citrus Tonic</span><span>$4.75</span></li>
+                <li><span>Single-Origin Pour Over</span><span>$4.50</span></li>
+                <li><span>Honeycomb Hot Chocolate</span><span>$4.25</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="page-number page-number--right">5</div>
+        </div>
+      </section>
+
+      <section class="page">
+        <div class="page-content craft-content">
+          <div class="craft-grid">
+            <div class="craft-column">
+              <p class="eyebrow">Craft &amp; community</p>
+              <h2>Shaping dough, shaping moments.</h2>
+              <p>
+                Sweet Hearth is equal parts bakehouse and gathering space. We host early-bird journal clubs, teach lamination
+                workshops, and keep the playlist soft so conversation can linger.
+              </p>
+              <div class="quote-card">
+                <blockquote>
+                  “Sweet Hearth is where Sunday begins—a croissant, a latte, and neighbors who feel like family.”
+                </blockquote>
+                <cite>— Lila M., Riverford local</cite>
+              </div>
+              <div class="contact-card">
+                <h3>Visit</h3>
+                <p>123 Market Street · Riverford</p>
+                <p>Tue–Fri 7a–4p · Sat–Sun 8a–3p</p>
+                <p>hello@sweethearth.example · (555) 0185</p>
+              </div>
+            </div>
+            <div class="craft-gallery">
+              <figure class="craft-photo">
+                <img src="assets/images/community.jpg" alt="Guests gathered around a table at Sweet Hearth Bakery" />
+                <figcaption>Neighbors linger over second cups.</figcaption>
+              </figure>
+              <figure class="craft-photo">
+                <img src="assets/images/baker-team.jpg" alt="Sweet Hearth bakery team smiling behind the counter" />
+                <figcaption>The Sweet Hearth crew.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="page-number page-number--left">6</div>
+        </div>
+      </section>
+
+      <section class="page cover back" data-density="soft">
+        <div class="page-content">
+          <p class="thanks">Thank you for sharing a slice of morning with us.</p>
+          <p class="socials">@sweethearthbakery · #MorningAtSweetHearth</p>
+          <div class="back-footer">
+            <span>Order ahead · scan in-store</span>
+            <span class="page-number">Back</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
